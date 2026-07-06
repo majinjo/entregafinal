@@ -1,0 +1,4 @@
+com\techlab\productosapi\controller\HelloController.class
+com\techlab\productosapi\ProductosApiApplication.class
+com\techlab\productosapi\service\ProductoService.class
+com\techlab\productosapi\controller\ProductoController.class
